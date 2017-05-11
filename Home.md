@@ -43,6 +43,8 @@ Need AIRFLOW or JENKINS in there
 # Ad hoc queries:
 
 # Minimal maintenance:
+OK
+Fairly script based deployment
 
 # Debuggability:
 OK
