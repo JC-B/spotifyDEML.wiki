@@ -53,9 +53,11 @@ Error logging
 NEED TO
 Inform on error and differentiate error levels
 
-**Future development**
+#Future development
 ML 👍
 Snippet processing to predict genre
+
+Recommendation and health
 
 Development fixes
 
